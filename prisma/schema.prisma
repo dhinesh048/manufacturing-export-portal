@@ -1,0 +1,86 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model User {
+  id           String    @id @default(cuid())
+  name         String
+  email        String    @unique
+  passwordHash String
+  role         String    @default("user")
+  createdAt    DateTime  @default(now())
+  products     Product[]
+  trades       Trade[]
+  quotes       Quote[]
+}
+
+model Product {
+  id            String   @id @default(cuid())
+  userId        String
+  user          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  name          String
+  category      String?
+  hsCode        String?
+  description   String?
+  declineReason String?
+  quantity      Float?
+  unit          String?
+  pricePerUnit  Float?
+  currency      String   @default("USD")
+  originCountry String?
+  status        String   @default("active")
+  createdAt     DateTime @default(now())
+  trades        Trade[]
+}
+
+model Trade {
+  id                 String    @id @default(cuid())
+  userId             String
+  user               User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  productId          String?
+  product            Product?  @relation(fields: [productId], references: [id], onDelete: SetNull)
+  productName        String
+  tradeType          String
+  quantity           Float?
+  unit               String?
+  pricePerUnit       Float?
+  totalValue         Float?
+  currency           String    @default("USD")
+  originCountry      String?
+  destinationCountry String?
+  carrier            String?
+  trackingId         String?
+  status             String    @default("pending")
+  shipmentDate       DateTime?
+  deliveryDate       DateTime?
+  createdAt          DateTime  @default(now())
+}
+
+model Quote {
+  id             String   @id @default(cuid())
+  userId         String?
+  user           User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
+  name           String?
+  email          String?
+  origin         String?
+  destination    String?
+  weight         Float?
+  serviceType    String?
+  estimatedPrice Float?
+  createdAt      DateTime @default(now())
+}
+
+model Blog {
+  id        String   @id @default(cuid())
+  title     String
+  slug      String   @unique
+  excerpt   String?
+  content   String?
+  category  String?
+  author    String?
+  createdAt DateTime @default(now())
+}

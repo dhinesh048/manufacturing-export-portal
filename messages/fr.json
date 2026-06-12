@@ -1,0 +1,20 @@
+{
+  "nav": {
+    "services": "Services",
+    "stats": "Statistiques",
+    "partners": "Partenaires",
+    "tracking": "Suivre l'envoi",
+    "blog": "Blog",
+    "quote": "Devis",
+    "contact": "Contact",
+    "login": "Connexion"
+  },
+  "home": {
+    "headline": "Connecter les marchés à travers le monde",
+    "subheadline": "Nous simplifions le commerce international avec une logistique fiable, une expertise douanière et des partenariats mondiaux.",
+    "cta": "Commencer"
+  },
+  "footer": {
+    "rights": "Tous droits réservés."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "nav": {
+    "services": "Services",
+    "stats": "Stats",
+    "partners": "Partners",
+    "tracking": "Track Shipment",
+    "blog": "Blog",
+    "quote": "Quote",
+    "contact": "Contact",
+    "login": "Login"
+  },
+  "home": {
+    "headline": "Connecting Markets Across the Globe",
+    "subheadline": "We simplify international trade with reliable logistics, customs expertise, and worldwide partnerships.",
+    "cta": "Get Started"
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  }
+}
