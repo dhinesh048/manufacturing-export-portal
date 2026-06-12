@@ -1,36 +1,132 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Manufacturing & Export Management Portal
 
-## Getting Started
+A modern Manufacturing & Export Management Portal built using Next.js, TypeScript, PostgreSQL, Prisma, and GraphQL.
 
-First, run the development server:
+## Overview
+
+This platform helps manufacturing companies manage products, inventory, suppliers, orders, shipments, and export documentation from a single dashboard.
+
+## Features
+
+### Dashboard
+
+* Business overview and analytics
+* Product statistics
+* Order tracking
+* Shipment monitoring
+
+### Inventory Management
+
+* Product catalog management
+* Stock tracking
+* Reorder level monitoring
+* Inventory updates
+
+### Supplier Management
+
+* Supplier registration
+* Contact management
+* Supplier performance tracking
+
+### Order Management
+
+* Create and manage orders
+* Track order status
+* Customer information management
+
+### Shipment Tracking
+
+* Shipment creation
+* Tracking number management
+* Export destination tracking
+* Shipment status updates
+
+### Export Documentation
+
+* Export document management
+* Document expiry tracking
+* Compliance support
+
+## Technology Stack
+
+### Frontend
+
+* Next.js
+* TypeScript
+* Tailwind CSS
+
+### Backend
+
+* Next.js API Routes
+* GraphQL
+
+### Database
+
+* PostgreSQL
+* Prisma ORM
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/dhinesh048/manufacturing-export-portal.git
+```
+
+Navigate to the project:
+
+```bash
+cd manufacturing-export-portal
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Create environment variables:
+
+```env
+DATABASE_URL="postgresql://postgres:password@localhost:5432/manufacturing_db"
+```
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Project Structure
 
-## Learn More
+```text
+src/
+├── app/
+├── components/
+├── lib/
+├── graphql/
+├── services/
+├── hooks/
+├── types/
+├── prisma/
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Future Enhancements
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+* AI-powered demand forecasting
+* Export compliance automation
+* Multi-warehouse support
+* Advanced analytics dashboard
+* Real-time shipment tracking
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Author
 
-## Deploy on Vercel
+Dhinesh Kumar S
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Sri Eshwar College of Engineering
